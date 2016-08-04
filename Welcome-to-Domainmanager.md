@@ -1,0 +1,1 @@
+Here you will find documentation on how to install and run the django 1.10 application "domainmanager"
